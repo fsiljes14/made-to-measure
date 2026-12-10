@@ -1,0 +1,89 @@
+/* Base: pager, design frames, edge pinning, type, nav, dots, reduced motion */
+:root{--vh:100vh;--gold:#c2a670;--cream:#f3ede0;--ink:#1b170a;--ivory:#f2ebd9;--mf:1}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#0b0803}
+body{font-family:Montserrat,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- pages + sections ---------- */
+#pages{position:fixed;inset:0;transition:transform .9s cubic-bezier(.65,0,.35,1);will-change:transform}
+.sec{position:absolute;left:0;width:100%;height:var(--vh);overflow:hidden}
+#s1{top:0;background:#0b0803}
+#s2{top:var(--vh);background:var(--ivory)}
+#s3{top:calc(var(--vh)*2);background:#100d02}
+#s4{top:calc(var(--vh)*3);background:var(--ivory)}
+#s5{top:calc(var(--vh)*4);background:#0e0b06}
+#s6{top:calc(var(--vh)*5);background:var(--ivory)}
+.sizer{position:absolute;inset:0}
+.frame{position:absolute;left:0;top:0;width:1440px;transform-origin:0 0;--ox:0px;--oy:0px}
+.frame>*,.nav>*{position:absolute}
+.scene{overflow:visible;pointer-events:none}
+body.mobile .sec.long{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+body.mobile .sec.long .sizer{position:relative;inset:auto}
+body.mobile .sec.long .dots{display:none}
+
+/* pin UI to the real window edges (ox/oy = spare band in design px) */
+.p-tl{translate:calc(var(--ox)*-1) calc(var(--oy)*-1)}
+.p-tr{translate:var(--ox) calc(var(--oy)*-1)}
+.p-t{translate:0 calc(var(--oy)*-1)}
+.p-l{translate:calc(var(--ox)*-1) 0}
+.p-br{translate:var(--ox) var(--oy)}
+.p-b{translate:0 var(--oy)}
+
+/* ---------- type ---------- */
+.serif{font-family:'Noto Serif Display',serif}
+.hl{font-family:'Noto Serif Display',serif;font-stretch:72%;font-weight:620;line-height:1;letter-spacing:-.005em;white-space:nowrap;text-transform:uppercase}
+.hl .ch{display:inline-block;opacity:0;filter:blur(8px);transform:translateY(.06em);
+  transition:opacity .55s ease-out,filter .55s ease-out,transform .55s ease-out}
+.hl.on .ch{opacity:1;filter:blur(0);transform:none}
+.hl.instant .ch{transition:none!important}
+.caps{text-transform:uppercase;white-space:nowrap;line-height:1}
+.slabel{font-size:21px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;line-height:1}
+
+/* tape-measure logo */
+.logo{width:112px;color:var(--gold);line-height:0}
+.logo svg{width:100%;height:auto;display:block}
+
+/* load fade (S1 UI) */
+.fade{opacity:0;transform:translateY(14px);transition:opacity .9s ease-out,transform .9s cubic-bezier(.2,.7,.2,1)}
+body.ready .fade{opacity:1;transform:none}
+
+/* ---------- nav (S1 + S3) ---------- */
+.nav{left:0;top:0;width:1440px;height:96px;color:var(--cream)}
+.nav .logo{left:58px;top:30px}
+.divider{left:190px;top:37px;width:1px;height:22px;background:rgba(243,237,224,.55)}
+.brand{left:208px;top:41px;font-size:12.5px;font-weight:500;letter-spacing:.2em}
+.nl{top:41px;font-size:12.5px;font-weight:500;letter-spacing:.17em;transition:color .3s}
+.nl:hover{color:var(--gold)}
+.pill{left:1112px;top:29px;width:178px;height:38px;border:1px solid rgba(243,237,224,.85);border-radius:19px;
+  display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:500;letter-spacing:.17em;text-indent:.17em;
+  transition:background .3s,color .3s}
+.pill:hover{background:var(--cream);color:var(--ink)}
+.bagbtn{left:1306px;top:35px;width:26px;height:26px}
+.bagbtn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.5}
+.badge{position:absolute;right:-7px;top:-5px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--gold);
+  color:#1b170a;font-size:10px;font-weight:700;line-height:17px;text-align:center}
+.badge[hidden]{display:none}
+.burger{left:1357px;top:39px;width:30px;height:18px;cursor:pointer}
+.burger i{position:absolute;left:0;width:30px;height:2px;background:var(--cream)}
+.burger i:nth-child(2){top:8px}.burger i:nth-child(3){top:16px}
+.mono{left:0;width:1440px;text-align:center;top:30px;font-size:52px;font-stretch:80%;font-weight:500;letter-spacing:-.04em;line-height:1;color:var(--gold)}
+body.mobile .brand,body.mobile .divider,body.mobile .nl,body.mobile .pill,body.mobile .mono{display:none}
+
+/* ---------- pagination dots (6, clickable) ---------- */
+.dots{left:646px;display:flex;gap:15px;color:var(--ink)}
+.dots button{width:12px;height:12px;border-radius:50%;border:1.4px solid currentColor;padding:0;transition:background .3s}
+.dots button.on,.dots button:hover{background:currentColor}
+.dark .dots{color:var(--cream)}
+
+/* shared buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:50px;padding:0 30px;border-radius:25px;
+  border:1.5px solid currentColor;font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
+  transition:background .3s,color .3s,border-color .3s}
+
+/* ---------- reduced motion ---------- */
+body.rm *{transition:none!important}
+body.rm .fade{opacity:1;transform:none}
+body.rm .hl .ch{opacity:1;filter:none;transform:none}

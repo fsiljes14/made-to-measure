@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Made to Measure</title>
+<meta name="description" content="T-shirts made to your exact measurements. Enter your measurements, pick a colour and fit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wdth,wght@0,62.5..100,100..900;1,62.5..100,100..900&family=Montserrat:wght@400..700&family=Inter:wght@400..600&display=block">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/story.css">
+<link rel="stylesheet" href="css/shop.css">
+<link rel="stylesheet" href="css/engine.css">
+<link rel="stylesheet" href="css/manifesto.css">
+</head>
+<body>
+
+<!-- shared SVG paint: fabric, stone, gold -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b48a66"/><stop offset=".55" stop-color="#946a48"/><stop offset="1" stop-color="#7c573a"/></linearGradient>
+    <linearGradient id="gBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3322"/><stop offset=".1" stop-color="#77543a"/><stop offset=".16" stop-color="#8d6545"/><stop offset="1" stop-color="#755236"/></linearGradient>
+    <linearGradient id="gSleeve" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a97f5c"/><stop offset="1" stop-color="#80593b"/></linearGradient>
+    <linearGradient id="gCollar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83603f"/><stop offset="1" stop-color="#674a31"/></linearGradient>
+    <linearGradient id="gSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c573a"/><stop offset="1" stop-color="#5c412b"/></linearGradient>
+    <linearGradient id="gInside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33241a"/><stop offset="1" stop-color="#5c412b"/></linearGradient>
+    <linearGradient id="gNavy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4560"/><stop offset="1" stop-color="#1e2638"/></linearGradient>
+    <linearGradient id="gNavySide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2638"/><stop offset="1" stop-color="#121826"/></linearGradient>
+    <linearGradient id="gNavyIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1019"/><stop offset="1" stop-color="#1a2131"/></linearGradient>
+    <!-- light/shadow overlays for the recolourable tee in the size engine -->
+    <linearGradient id="gShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".24"/></linearGradient>
+    <linearGradient id="gShadeIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6c987"/><stop offset=".2" stop-color="#b38c48"/><stop offset=".4" stop-color="#ecd396"/>
+      <stop offset=".6" stop-color="#a88241"/><stop offset=".8" stop-color="#e2c27e"/><stop offset="1" stop-color="#b08a47"/></linearGradient>
+    <linearGradient id="gGoldB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efd79c"/><stop offset=".5" stop-color="#c9a660"/><stop offset="1" stop-color="#9c7a3c"/></linearGradient>
+    <linearGradient id="gGoldSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7843f"/><stop offset="1" stop-color="#6e5426"/></linearGradient>
+    <linearGradient id="gStoneTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c261d"/><stop offset="1" stop-color="#17130d"/></linearGradient>
+    <linearGradient id="gStoneSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141009"/><stop offset="1" stop-color="#080604"/></linearGradient>
+    <radialGradient id="gBoardTop" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#2a241b"/><stop offset="1" stop-color="#120f0a"/></radialGradient>
+    <pattern id="knit" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <path d="M0 2.5H5" stroke="rgba(40,25,10,.09)" stroke-width="1.2"/></pattern>
+    <filter id="softDark" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#000" flood-opacity=".5"/></filter>
+    <filter id="softLight" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#46371e" flood-opacity=".24"/></filter>
+    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+</svg>
+
+<div id="pages">
+
+  <!-- ========== 1 · hero ========== -->
+  <section class="sec dark" id="s1" aria-label="You are not a size">
+    <div class="frame">
+      <div class="floor" data-m></div>
+      <h1 class="hl split" id="l1a" data-m>You are</h1>
+      <div class="hl split" id="l1b" data-m>not a size.</div>
+      <svg class="scene" id="sc1" viewBox="0 0 1440 885" data-m aria-hidden="true"></svg>
+      <div class="s1label caps fade" data-m>Section 01 — Made-to-measure t-shirts</div>
+      <a class="cta caps fade p-br" href="#" data-go="4" data-m>Find your fit
+        <svg width="9" height="15" viewBox="0 0 9 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5l6 6-6 6"/></svg>
+      </a>
+      <a class="chat fade p-br" href="#" aria-label="Chat" data-m>
+        <svg width="27" height="24" viewBox="0 0 27 24" fill="none" stroke="#2a2114" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M4.5 1.5h18a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H11.5l-6 5v-5h-1a3 3 0 0 1-3-3v-10a3 3 0 0 1 3-3z"/>
+          <g fill="#2a2114" stroke="none"><circle cx="8.5" cy="9.5" r="1.4"/><circle cx="13.5" cy="9.5" r="1.4"/><circle cx="18.5" cy="9.5" r="1.4"/></g>
+        </svg>
+      </a>
+      <nav class="nav fade" aria-label="Main">
+        <a class="logo p-tl" href="#" data-go="0" data-m></a>
+        <span class="divider p-tl"></span>
+        <span class="brand caps p-tl">Made to Measure | Atelier</span>
+        <a class="nl caps p-tr" style="left:772px" href="#" data-go="3">Shop</a>
+        <a class="nl caps p-tr" style="left:844px" href="#" data-go="4">Size engine</a>
+        <a class="nl caps p-tr" style="left:991px" href="#" data-go="5">Manifesto</a>
+        <a class="pill caps p-tr" href="#" data-go="4">Find your fit</a>
+        <a class="bagbtn p-tr" href="#" data-go="4" aria-label="Bag" data-m><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12.5H6z"/><path d="M8.5 10V6.8a3.5 3.5 0 0 1 7 0V10"/></svg><span class="badge" hidden>0</span></a>
+        <span class="burger p-tr" role="button" aria-label="Menu" tabindex="0" data-m><i></i><i></i><i></i></span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ========== 2 · the pattern ========== -->
+  <section class="sec" id="s2" aria-label="The pattern">
+    <div class="frame">
+      <h2 class="hl split p-l" id="l2a" data-m>Three measures.</h2>
+      <div class="hl split p-l" id="l2b" data-m>Twenty-four blocks.</div>
+      <div class="shadow" data-m></div>
+      <svg class="scene" id="sc2" viewBox="0 0 1440 848" data-m aria-hidden="true"></svg>
+      <a class="logo p-tl" href="#" data-go="0" data-m></a>
+      <div class="slabel p-l" data-m>Section 02 — The pattern</div>
+      <div class="dots" data-m></div>
+    </div>
+  </section>
+
+  <!-- ========== 3 · made to order ========== -->
+  <section class="sec dark" id="s3" aria-label="Made to order">
+    <div class="frame">
+      <svg class="scene" id="sc3" viewBox="0 0 1440 813" data-m aria-hidden="true"></svg>
+      <nav class="nav" aria-label="Main">
+        <a class="logo p-tl" href="#" data-go="0" data-m></a>
+        <span class="divider p-tl"></span>
+        <span class="brand caps p-tl">Made to Measure | Atelier</span>
+        <span class="mono serif p-t">MM</span>
+        <a class="nl caps p-tr" style="left:772px" href="#" data-go="3">Shop</a>
+        <a class="nl caps p-tr" style="left:844px" href="#" data-go="4">Size engine</a>
+        <a class="nl caps p-tr" style="left:991px" href="#" data-go="5">Manifesto</a>
+        <a class="pill caps p-tr" href="#" data-go="4">Find your fit</a>
+        <a class="bagbtn p-tr" href="#" data-go="4" aria-label="Bag" data-m><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12.5H6z"/><path d="M8.5 10V6.8a3.5 3.5 0 0 1 7 0V10"/></svg><span class="badge" hidden>0</span></a>
+        <span class="burger p-tr" role="button" aria-label="Menu" tabindex="0" data-m><i></i><i></i><i></i></span>
+      </nav>
+      <div class="s3copy p-l" data-m>
+        <div class="s3label caps">Section 03 — Made to order</div>
+        <h2 class="s3title serif">Made to order.</h2>
+        <ul class="promises">
+          <li><b>Free remake</b>Not perfect? We remake it free, up to 60 days.</li>
+          <li><b>Free shipping</b>Worldwide, shipped from Europe.</li>
+          <li><b>Saved fit profile</b>Measure once. Reorder in any colour.</li>
+          <li><b>Real people</b>Fit specialists on chat, 7 days a week.</li>
+        </ul>
+      </div>
+      <div class="dots" data-m></div>
+      <div class="tag p-b" data-m>Made for one body only</div>
+    </div>
+  </section>
+
+  <!-- ========== 4 · shop ========== -->
+  <section class="sec long" id="s4" aria-label="The collection">
+    <div class="sizer"><div class="frame">
+      <h2 class="hl split p-l" id="l4a" data-m>Four colours.</h2>
+      <div class="hl split p-l" id="l4b" data-m>One size: yours.</div>
+      <a class="logo p-tl" href="#" data-go="0" data-m></a>
+      <div class="slabel p-l" data-m>Section 04 — The collection</div>
+      <div class="wrap" data-m>
+        <div class="filter" role="group" aria-label="Show">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="women" aria-pressed="false">Women</button>
+          <button type="button" data-filter="men" aria-pressed="false">Men</button>
+        </div>
+        <div class="shop-grid" id="shopGrid"></div>
+      </div>
+      <div class="dots" data-m></div>
+    </div></div>
+  </section>
+
+  <!-- ========== 5 · size engine ========== -->
+  <section class="sec long dark" id="s5" aria-label="The size engine">
+    <div class="sizer"><div class="frame">
+      <h2 class="hl split" id="l5a" data-m>Twenty-four sizes.</h2>
+      <div class="hl split" id="l5b" data-m>Three measures.</div>
+      <a class="logo p-tl" href="#" data-go="0" data-m></a>
+      <div class="slabel" data-m>Section 05 — The size engine</div>
+      <div class="wrap" data-m><div class="engine" id="engine"></div></div>
+      <div class="dots" data-m></div>
+    </div></div>
+  </section>
+
+  <!-- ========== 6 · manifesto ========== -->
+  <section class="sec long" id="s6" aria-label="The manifesto">
+    <div class="sizer"><div class="frame">
+      <h2 class="hl split p-l" id="l6a" data-m>Clothes should fit people.</h2>
+      <div class="hl split p-l" id="l6b" data-m>Not the other way round.</div>
+      <a class="logo p-tl" href="#" data-go="0" data-m></a>
+      <div class="slabel p-l" data-m>Section 06 — The manifesto</div>
+      <div class="wrap" data-m>
+        <div class="mani">
+          <div class="col"><h3>The shop decided</h3>
+            <p>For a century the shop has decided what shape you are. Small, medium, large: three or four guesses, made in a meeting, sold to millions. A garment is made for a person. It should start with that person, not with a rack.</p></div>
+          <div class="col"><h3>The old way, on purpose</h3>
+            <p>We do not automate what should be done well. We measure, we calculate, and then a person cuts your cloth. Technology helps us be precise; it does not replace the hands.</p></div>
+          <div class="col"><h3>Value, not volume</h3>
+            <p>Nothing is made until you order it. No overproduction, no unsold stock, no landfill. We would rather sell you one t-shirt you wear for years than five you forget in a drawer.</p></div>
+          <figure class="fig"><img src="assets/vintage/weaver.jpg" alt="An old weaver at a wooden loom" decoding="async">
+            <figcaption>Fig. 1 — The weaver. Every thread passed through a pair of hands.</figcaption></figure>
+          <blockquote class="quote">“You are not a size. You are a person with measurements.”</blockquote>
+          <ol class="principles">
+            <li><b>I. People first</b><span>The garment adapts to you. You never adapt to the garment.</span></li>
+            <li><b>II. Craft over speed</b><span>Fewer pieces, made properly, by people who care how they are made.</span></li>
+            <li><b>III. Made to last</b><span>Good cloth, honest seams and a free remake if it is not right.</span></li>
+          </ol>
+          <div class="sign"><p>Signed, the people who cut your cloth.</p>
+            <a class="btn" href="#" data-go="4">Find your fit →</a></div>
+        </div>
+      </div>
+      <div class="dots" data-m></div>
+    </div></div>
+  </section>
+</div>
+
+<script src="js/svg.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/sizing.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/pager.js"></script>
+</body>
+</html>

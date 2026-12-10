@@ -1,0 +1,39 @@
+/* Sections 1–3: hero, the pattern, made to order */
+
+/* ---------- S1: the measure ---------- */
+.floor{left:-1200px;top:770px;width:3840px;height:1600px;background:linear-gradient(#0b0803,#16120a 36px,#15110a)}
+#s1 .hl{left:0;width:1440px;text-align:center;font-size:157px;color:#40301d}
+#l1a{top:150px}#l1b{top:276px}
+#sc1{left:0;top:0;width:1440px;height:885px}
+.s1label{left:0;width:1440px;top:121px;text-align:center;font-size:19.5px;font-weight:500;letter-spacing:.11em;color:var(--cream)}
+.cta{left:1032px;top:802px;display:flex;align-items:center;gap:14px;font-size:18.5px;font-weight:500;letter-spacing:.12em;
+  color:var(--cream);padding-bottom:9px;border-bottom:1.5px solid var(--gold)}
+.chat{left:1345px;top:785px;width:62px;height:62px;border-radius:50%;background:#b49766;display:flex;align-items:center;justify-content:center;
+  transition:scale .35s cubic-bezier(.3,1.5,.5,1),opacity .9s ease-out,transform .9s cubic-bezier(.2,.7,.2,1)}
+.chat:hover{scale:1.07}
+
+/* ---------- S2: the pattern ---------- */
+#s2 .hl{left:38px;font-size:172px;font-weight:600;color:#14110a}
+#l2a{top:98px}#l2b{top:242px}
+.shadow{left:330px;top:735px;width:780px;height:60px;filter:blur(6px);
+  background:radial-gradient(closest-side,rgba(70,55,30,.30),rgba(70,55,30,.12) 55%,rgba(70,55,30,0))}
+#sc2{left:0;top:0;width:1440px;height:848px}
+#s2 .logo{left:58px;top:30px;color:var(--ink)}
+#s2 .slabel{left:62px;top:94px;color:var(--ink)}
+#s2 .dots{top:800px}
+
+/* ---------- S3: made to order ---------- */
+#sc3{left:0;top:0;width:1440px;height:813px}
+.s3copy{left:50px;top:236px;width:440px;color:var(--cream)}
+.s3label{font-size:20px;font-weight:500;letter-spacing:.05em}
+.s3title{margin-top:10px;font-size:79px;font-stretch:76%;font-weight:560;line-height:1;color:#f1ebdc;text-transform:uppercase;white-space:nowrap}
+.promises{list-style:none;margin-top:22px;border-top:1px solid rgba(243,237,224,.18)}
+.promises li{padding:11px 0;border-bottom:1px solid rgba(243,237,224,.18);font-family:Inter,sans-serif;font-size:15.5px;line-height:1.35;color:#efe8d8}
+.promises b{display:block;margin-bottom:3px;font-family:Montserrat,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+#s3 .dots{top:651px}
+.tag{left:0;width:1440px;top:683px;text-align:center;font-size:86px;font-weight:600;font-stretch:72%;
+  background:linear-gradient(#b39c6c,#8b7448);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.mobile .s3label{font-size:26px}
+body.mobile .s3title{font-size:104px}
+body.mobile .promises li{font-size:28px;padding:18px 0}
+body.mobile .promises b{font-size:20px;margin-bottom:6px}
